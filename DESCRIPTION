@@ -1,0 +1,8 @@
+Package: horserace
+Title: Replication of US Presidential Horse Race News Analyses
+Version: 0.1.0
+Description: Reconstructs headline, daily outlet and survey comparisons for the
+    2012 and 2016 presidential campaigns from the deposited Stata files.
+Imports: haven, sandwich
+Suggests: renv
+Encoding: UTF-8

@@ -1,0 +1,19 @@
+"debate","choice","passed","Freq"
+"1","Fox","FALSE",8
+"2","Fox","FALSE",3
+"3","Fox","FALSE",5
+"1","NYT","FALSE",5
+"2","NYT","FALSE",9
+"3","NYT","FALSE",40
+"1","Other news","FALSE",4
+"2","Other news","FALSE",3
+"3","Other news","FALSE",5
+"1","Fox","TRUE",60
+"2","Fox","TRUE",30
+"3","Fox","TRUE",42
+"1","NYT","TRUE",49
+"2","NYT","TRUE",64
+"3","NYT","TRUE",61
+"1","Other news","TRUE",124
+"2","Other news","TRUE",127
+"3","Other news","TRUE",97

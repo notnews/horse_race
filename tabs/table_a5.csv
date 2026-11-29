@@ -1,0 +1,22 @@
+"field","value","count","n","share"
+"partyid","Democratic",245,638,0.384012539184953
+"partyid","Independent (lean towards Democratic)",101,638,0.158307210031348
+"partyid","Independent (lean towards Republican)",79,638,0.123824451410658
+"partyid","Independent (no lean)",115,638,0.18025078369906
+"partyid","Republican",98,638,0.153605015673981
+"candidatechoice","Donald Trump",166,637,0.260596546310832
+"candidatechoice","Hillary Clinton",326,637,0.511773940345369
+"candidatechoice","Not voting/other",145,637,0.227629513343799
+"education","2-year degree",72,638,0.112852664576803
+"education","4-year college degree",265,638,0.415360501567398
+"education","High school/GED",77,638,0.120689655172414
+"education","Some college",145,638,0.227272727272727
+"education","Some graduate school or graduate degree",75,638,0.117554858934169
+"education","Some high school",4,638,0.00626959247648903
+"gender","Female",292,637,0.45839874411303
+"gender","Male",345,637,0.54160125588697
+"age","18-29",208,638,0.326018808777429
+"age","30-39",244,638,0.382445141065831
+"age","40-49",102,638,0.15987460815047
+"age","50-64",72,638,0.112852664576803
+"age","65 & over",12,638,0.0188087774294671

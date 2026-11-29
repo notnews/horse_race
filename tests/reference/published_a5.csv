@@ -1,0 +1,22 @@
+variable,value,published_label,mean,n
+partyid,Democratic,Democratic,0.384,638
+partyid,Independent (lean towards Democratic),Lean Dem.,0.124,638
+partyid,Independent (no lean),Independent (no lean),0.158,638
+partyid,Independent (lean towards Republican),Lean Rep.,0.180,638
+partyid,Republican,Republican,0.154,638
+candidatechoice,Donald Trump,Trump,0.261,637
+candidatechoice,Hillary Clinton,Clinton,0.512,637
+candidatechoice,Not voting/other,Not voting/other,0.228,637
+education,Some high school,Some HS,0.006,638
+education,High school/GED,HS degree,0.121,638
+education,Some college,Some college,0.227,638
+education,2-year degree,2 yr degree,0.113,638
+education,4-year college degree,4 yr coll. degree,0.415,638
+education,Some graduate school or graduate degree,> college,0.118,638
+gender,Female,Female,0.458,637
+gender,Male,Male,0.542,637
+age,18-29,18-29,0.326,638
+age,30-39,30-39,0.382,638
+age,40-49,40-49,0.160,638
+age,50-64,50-64,0.113,638
+age,65 & over,≥ 65,0.019,638
