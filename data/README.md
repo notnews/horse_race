@@ -12,6 +12,12 @@ The 12 files under `raw/` are the data deposited with the [replication package](
 
 The three `survey/survey{1,2,3}results.dta` files hold 250, 236, and 250 responses. Respondents selected an article and then answered a question about it. The analysis uses the supplied worker identifier in memory to assess repeated participation. Survey outputs contain aggregate results.
 
+## Relationship to the Extreme Recall surveys
+
+The original *Extreme Recall* study recruited Mechanical Turk workers in 2013 to name politicians who came to mind. The 2023 project reuses that wave and adds a January 2023 Lucid survey. The two recall repositories contain byte-identical copies of the original survey archive, the recoded responses, and the cleaned Stata file used in the 2023 project's first-wave analysis. [Original recall survey](https://github.com/notnews/extreme_recall/tree/52573ddeeb2cd97ff4f2fb26b822a7061f5e2184/data/turk) · [First-wave analysis](https://github.com/notnews/extreme_recall_2023/blob/bea6f89d0b2e6fcff0a79e9897926e94bdf56092/scripts/01_results_w1.R) · [Lucid survey preparation](https://github.com/notnews/extreme_recall_2023/blob/bea6f89d0b2e6fcff0a79e9897926e94bdf56092/scripts/00_survey_df_clean.R)
+
+The 2016 debate surveys also recruited on Mechanical Turk. Their deposited analysis starts with three prepared files containing article choices and answers to a reading check. The recall studies start from different responses and score different tasks. The horse-race deposit contains no fielding script or original survey export that would establish whether the researchers reused collection software. [Original debate survey files and analysis](https://github.com/notnews/horse_race/tree/5eb1bed49c229cab6776c3fd862044b301cf1722/Survey)
+
 ## Reading the scores
 
 Higher values favor Republican chances. Slant 1 includes headlines where at most one coder selected ambiguous or irrelevant. Slant 2 requires all coders to regard the headline as relevant. Slant 3 requires all coders to regard it as both relevant and unambiguous. Slant 1 and Slant 2 can each admit stories the other excludes. A missing score removes the observation only for that score.
