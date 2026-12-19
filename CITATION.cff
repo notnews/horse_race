@@ -1,0 +1,34 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: The Supply of Media Slant Across Outlets and Demand for Slant Within Outlets: Evidence from US Presidential Campaign News"
+authors:
+  - given-names: "Marcel"
+    family-names: "Garz"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Daniel"
+    family-names: "Stone"
+  - given-names: "Justin"
+    family-names: "Wallace"
+repository-code: "https://github.com/notnews/horse_race"
+url: "https://gsood.com/research/the-supply-of-media-slant-across-outlets-and-demand-for-slant-within-outlets-evidence-from-us-presidential-campaign-news/"
+preferred-citation:
+  type: article
+  title: "The Supply of Media Slant Across Outlets and Demand for Slant Within Outlets: Evidence from US Presidential Campaign News"
+  authors:
+    - given-names: "Marcel"
+      family-names: "Garz"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Daniel"
+      family-names: "Stone"
+    - given-names: "Justin"
+      family-names: "Wallace"
+  journal: "European Journal of Political Economy"
+  volume: "63"
+  start: "101877"
+  year: 2020
+  doi: "10.1016/j.ejpoleco.2020.101877"
+  url: "https://doi.org/10.1016/j.ejpoleco.2020.101877"
